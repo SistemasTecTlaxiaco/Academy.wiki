@@ -1,6 +1,4 @@
 Welcome to the Academy wiki!
-# Objetivos del Proyecto
-
 ## OBJ–01: Desarrollar una plataforma educativa para aprendizaje continuo
 
 | **Descripción** | Desarrollar una plataforma en la que se pueda aprender continuamente para diferentes sectores educativos. |
