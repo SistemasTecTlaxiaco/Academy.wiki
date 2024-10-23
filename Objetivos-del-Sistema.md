@@ -1,7 +1,7 @@
 Welcome to the Academy wiki!
 ## OBJ–01: Desarrollar una plataforma educativa para aprendizaje continuo
 
-| **Descripción** | Desarrollar una plataforma en la que se pueda aprender continuamente para diferentes sectores educativos. |
+| **Descripción** | El sistema debe permitir una fluidez y navegación continúa. |
 |-----------------|--------------------------------------------------------------------------------------------------------|
 | **Estabilidad** | Alta                                                                                                    |
 | **Comentarios** | Ninguno                                                                                                 |
