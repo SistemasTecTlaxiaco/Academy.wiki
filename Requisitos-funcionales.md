@@ -1,5 +1,3 @@
-# Requisitos Funcionales - Plataforma Educativa con Blockchain y NFTs
-
 | **ID**  | **Requisito Funcional**                              | **Descripción** |
 |---------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **RF–01**   | **Registro de curso en formato NFT**                     | El sistema debe permitir a los profesores registrar cursos y certificaciones en formato NFT para garantizar autenticidad. |
