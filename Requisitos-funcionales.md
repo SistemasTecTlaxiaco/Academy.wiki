@@ -1,36 +1,23 @@
-| Campo                     | Detalle                                                                                                                |
-|---------------------------|------------------------------------------------------------------------------------------------------------------------|
-| **ID**                    | RF–5.2 Requisitos funcionales                                                                                          |
-| **Versión**               | 1.0 (2024-10-29)                                                                                                       |
-| **Autores**               | • Rosa Pérez (Desarrollo de Software)                                                                                  |
-|                           | • Juan Martínez (Arquitectura de Software)                                                                             |
-| **Fuentes**               | • Documentación de objetivos de la plataforma educativa (Desarrollo de Software)                                       |
-|                           | • Entrevistas con usuarios finales (Recursos Humanos)                                                                  |
-| **Objetivos asociados**   | • OBJ–1 Cumplir con los objetivos de gestión y protección de datos                                                     |
-|                           | • OBJ–2 Facilitar el acceso y manejo de contenido educativo                                                            |
-| **Requisitos asociados**  | • RF–1 Gestión de autenticación y perfiles de usuario                                                                 |
-|                           | • RF–3 Mantenimiento de contenidos educativos                                                                          |
-| **Descripción**           | La plataforma debe contar con las funcionalidades necesarias para cubrir los objetivos planteados, desde la perspectiva de los usuarios y del sistema. |
-| **Precondición**          | La plataforma debe estar en funcionamiento y accesible para los usuarios autorizados.                                  |
-| **Secuencia**             | Paso   | Acción                                                                                                        |
-|                           | p1     | El usuario ingresa a la plataforma y se autentica usando sus credenciales de acceso (usuario y contraseña).   |
-|                           | p2     | El sistema verifica la autenticidad de las credenciales y asigna los permisos correspondientes al usuario.     |
-|                           | p3     | El sistema muestra las opciones de navegación y acceso a los contenidos educativos y perfiles de usuario, en función de los permisos asignados. |
-|                           | p4     | El usuario selecciona una opción de la plataforma (ej. acceso a contenido educativo o perfil personal).       |
-|                           | p5     | El sistema responde a la acción seleccionada, cargando el contenido solicitado o redirigiendo al área adecuada. |
-|                           | p6     | El sistema guarda un registro de las actividades realizadas por el usuario para fines de auditoría y monitoreo. |
-| **Postcondición**         | El usuario accede correctamente a la funcionalidad solicitada, y el sistema mantiene registros de actividad.           |
-| **Excepciones**           | Paso   | Acción                                                                                                        |
-|                           | pi     | Si el usuario ingresa credenciales incorrectas, el sistema muestra un mensaje de error e indica el intento fallido. |
-|                           | pj     | Si el usuario intenta acceder a una funcionalidad sin los permisos adecuados, el sistema bloquea el acceso y muestra un mensaje de acceso restringido. |
-|                           | pk     | Si ocurre un error interno (por ejemplo, problema de conexión a la base de datos), el sistema muestra un mensaje de error al usuario y registra los detalles del fallo para revisión. |
-| **Rendimiento**           | Paso   | Cota de tiempo                                                                                                |
-|                           | q1     | Autenticación y acceso a la plataforma: menos de 2 segundos.                                                  |
-|                           | q2     | Carga de contenido educativo: menos de 3 segundos por recurso, garantizando fluidez en la experiencia del usuario. |
-|                           | q3     | Registro de actividad y auditoría: ejecución en tiempo real sin afectar el rendimiento general de la plataforma. |
-| **Frecuencia esperada**   | Uso diario con acceso ilimitado por usuario.                                                                           |
-| **Importancia**           | Alta, ya que asegura el cumplimiento de los objetivos principales de la plataforma.                                    |
-| **Urgencia**              | Alta, esencial para el lanzamiento de la plataforma.                                                                   |
-| **Estado**                | En desarrollo, pendiente de pruebas finales.                                                                           |
-| **Estabilidad**           | Estable, sujeta a modificaciones menores según cambios en los objetivos.                                               |
-| **Comentarios**           | Esta funcionalidad es clave para la interacción y satisfacción de los usuarios en la plataforma, así como para la correcta administración del contenido educativo. |
+# Requisitos Funcionales - Plataforma Educativa con Blockchain y NFTs
+
+| **ID**  | **Requisito Funcional**                              | **Descripción** |
+|---------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **RF–01**   | **Registro de curso en formato NFT**                     | El sistema debe permitir a los profesores registrar cursos y certificaciones en formato NFT para garantizar autenticidad. |
+| **RF–02**   | **Registro de perfil de usuario**                        | El sistema debe permitir a los usuarios crear y gestionar su perfil educativo, incluyendo su historial de cursos y logros. |
+| **RF–03**   | **Generación de certificado NFT**                        | El sistema debe permitir la emisión de certificados en formato NFT al completar un curso o evaluación. |
+| **RF–04**   | **Validación de certificados NFT**                       | El sistema debe permitir la verificación de la autenticidad de los certificados mediante la blockchain. |
+| **RF–05**   | **Consulta de cursos y certificados**                    | El sistema debe permitir a los usuarios consultar los cursos y certificados disponibles en la plataforma. |
+| **RF–06**   | **Notificaciones de estado de curso y certificación**    | El sistema debe enviar notificaciones sobre el progreso en los cursos y el estado de certificación de los estudiantes. |
+| **RF–07**   | **Carga de contenidos educativos en múltiples formatos** | El sistema debe permitir la carga de contenidos en formatos comunes (PDF, videos, imágenes) para complementar los cursos. |
+| **RF–08**   | **Integración con wallets de criptomonedas**             | El sistema debe permitir a los usuarios conectar sus wallets para adquirir cursos y gestionar certificados en NFT. |
+| **RF–09**   | **Generación de informes de progreso**                   | El sistema debe generar informes sobre el progreso de los estudiantes y la validez de sus certificados en NFT. |
+| **RF–10**   | **Protección de datos y seguridad blockchain**           | El sistema debe implementar medidas de seguridad para proteger la información de los usuarios y la integridad de los NFTs. |
+| **RF–11**   | **Recomendaciones personalizadas**                       | El sistema debe ofrecer recomendaciones de cursos basadas en el historial de aprendizaje del usuario y sus intereses. |
+| **RF–12**   | **Acceso a foros y comunicación entre usuarios**         | El sistema debe permitir a los estudiantes y profesores comunicarse mediante foros, chat en tiempo real y mensajes. |
+| **RF–13**   | **Reportes de impacto ambiental**                        | El sistema debe permitir a los usuarios conocer el impacto ambiental de sus transacciones en la plataforma. |
+| **RF–14**   | **Rastreo y consulta de transacciones**                  | El sistema debe permitir a los usuarios consultar el historial de transacciones relacionadas con sus NFTs y certificados. |
+| **RF–15**   | **Edición y actualización de contenidos**                | El sistema debe permitir a los profesores actualizar o editar los contenidos de sus cursos y materiales educativos. |
+
+---
+
+Este catálogo de requisitos funcionales cubre las principales funcionalidades de la plataforma, integrando blockchain y NFTs para una experiencia educativa personalizada y segura.
