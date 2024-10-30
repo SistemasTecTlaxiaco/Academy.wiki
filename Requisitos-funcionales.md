@@ -1,21 +1,26 @@
-| **ID**  | **Requisito Funcional**                              | **Descripción** |
-|---------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| **RF–01**   | **Registro de curso en formato NFT**                     | El sistema debe permitir a los profesores registrar cursos y certificaciones en formato NFT para garantizar autenticidad. |
-| **RF–02**   | **Registro de perfil de usuario**                        | El sistema debe permitir a los usuarios crear y gestionar su perfil educativo, incluyendo su historial de cursos y logros. |
-| **RF–03**   | **Generación de certificado NFT**                        | El sistema debe permitir la emisión de certificados en formato NFT al completar un curso o evaluación. |
-| **RF–04**   | **Validación de certificados NFT**                       | El sistema debe permitir la verificación de la autenticidad de los certificados mediante la blockchain. |
-| **RF–05**   | **Consulta de cursos y certificados**                    | El sistema debe permitir a los usuarios consultar los cursos y certificados disponibles en la plataforma. |
-| **RF–06**   | **Notificaciones de estado de curso y certificación**    | El sistema debe enviar notificaciones sobre el progreso en los cursos y el estado de certificación de los estudiantes. |
-| **RF–07**   | **Carga de contenidos educativos en múltiples formatos** | El sistema debe permitir la carga de contenidos en formatos comunes (PDF, videos, imágenes) para complementar los cursos. |
-| **RF–08**   | **Integración con wallets de criptomonedas**             | El sistema debe permitir a los usuarios conectar sus wallets para adquirir cursos y gestionar certificados en NFT. |
-| **RF–09**   | **Generación de informes de progreso**                   | El sistema debe generar informes sobre el progreso de los estudiantes y la validez de sus certificados en NFT. |
-| **RF–10**   | **Protección de datos y seguridad blockchain**           | El sistema debe implementar medidas de seguridad para proteger la información de los usuarios y la integridad de los NFTs. |
-| **RF–11**   | **Recomendaciones personalizadas**                       | El sistema debe ofrecer recomendaciones de cursos basadas en el historial de aprendizaje del usuario y sus intereses. |
-| **RF–12**   | **Acceso a foros y comunicación entre usuarios**         | El sistema debe permitir a los estudiantes y profesores comunicarse mediante foros, chat en tiempo real y mensajes. |
-| **RF–13**   | **Reportes de impacto ambiental**                        | El sistema debe permitir a los usuarios conocer el impacto ambiental de sus transacciones en la plataforma. |
-| **RF–14**   | **Rastreo y consulta de transacciones**                  | El sistema debe permitir a los usuarios consultar el historial de transacciones relacionadas con sus NFTs y certificados. |
-| **RF–15**   | **Edición y actualización de contenidos**                | El sistema debe permitir a los profesores actualizar o editar los contenidos de sus cursos y materiales educativos. |
-
----
-
-Este catálogo de requisitos funcionales cubre las principales funcionalidades de la plataforma, integrando blockchain y NFTs para una experiencia educativa personalizada y segura.
+| **Campo**               | **Detalles**                                                                                                   |
+|-------------------------|---------------------------------------------------------------------------------------------------------------|
+| **ID**                  | RF–01                                                                                                         |
+| **Nombre Descriptivo**  | Registro y Validación de Documentos Académicos como NFTs                                                      |
+| **Versión**             | 1.0 (2024-10-29)                                                                                              |
+| **Autores**             | Equipo de Desarrollo de Plataforma Educativa (EduTech Inc.)                                                   |
+| **Fuentes**             | Requerimientos de Usuario (EduTech Inc.)                                                                      |
+| **Objetivos Asociados** | OBJ–01: Garantizar la autenticidad y seguridad de documentos académicos mediante NFTs                         |
+| **Requisitos Asociados**| RF–02: Actualización de Documentos, RF–03: Consulta de Documentos, RNF–01: Copias de Seguridad               |
+| **Descripción**         | El sistema deberá permitir el registro, validación y generación de documentos académicos como NFTs. Cada documento validado quedará almacenado en blockchain, garantizando su autenticidad y accesibilidad.                                             |
+| **Blockchain Específica** | Ethereum                                                                                                    |
+| **Tipos de NFT Soportados** | Diploma, Certificado de Curso, Transcripción de Notas                                                     |
+| **Precondición**        | Usuario autenticado en la plataforma con perfil verificado                                                    |
+| **Secuencia Normal**    | p1: El usuario selecciona la opción para registrar un nuevo documento académico.                              |
+|                         | p2: El sistema solicita cargar el documento en formato compatible (PDF, JPEG).                                |
+|                         | p3: El sistema verifica la validez del documento con bases de datos externas y procede a su registro en blockchain. |
+|                         | p4: El documento se convierte en un NFT y se asocia al perfil del usuario.                                    |
+| **Postcondición**       | El documento queda registrado como NFT y se almacena en blockchain. El usuario puede verificar su autenticidad en cualquier momento.  |
+| **Excepciones**         | pi: Si el documento no cumple con los requisitos, se muestra un mensaje de error y no se registra en blockchain. |
+| **Rendimiento**         | La validación y registro deben completarse en menos de 5 segundos                                            |
+| **Frecuencia Esperada** | 50 registros de documentos académicos al día                                                                  |
+| **Importancia**         | Crítico para la autenticación de documentos                                                                   |
+| **Urgencia**            | Inmediato, necesario para lanzamiento inicial                                                                 |
+| **Estado**              | En desarrollo                                                                                                |
+| **Estabilidad**         | Alta                                                                                                          |
+| **Comentarios**         | Se planea implementar soporte para más formatos de documentos en futuras versiones.                          |
