@@ -1,0 +1,1 @@
+Esta sección define y organiza los requisitos necesarios para la implementación y el correcto funcionamiento de la plataforma, divididos en requisitos de almacenamiento, funcionales y no funcionales.
