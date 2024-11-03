@@ -2,4 +2,4 @@
 # Participantes del Proyecto....................2
 # Descripción del sistema actual................3
 # Objetivos del sistema.........................4
-## desarrollar una plataforma 
+ desarrollar una plataforma 
