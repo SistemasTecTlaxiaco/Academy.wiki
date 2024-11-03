@@ -1,5 +1,5 @@
-# Instituto Tecnológico Nacional de México
-# Instituto Tecnológico de Tlaxiaco
+Instituto Tecnológico Nacional de México
+Instituto Tecnológico de Tlaxiaco
 
 ## Información General
 ### Carrera: Ingeniería en Sistemas Computacionales
