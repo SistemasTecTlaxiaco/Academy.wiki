@@ -1,4 +1,4 @@
-# 1. Justificación del Proyecto ☕  
+# 1. Justificación del Proyecto   
 
 El proyecto **Academy** surge con el propósito de desarrollar una **plataforma educativa basada en tecnologías Web 3**, enfocada en la **gestión y distribución de cursos y documentos digitales** de manera **descentralizada, segura y accesible**.  
 
@@ -8,7 +8,7 @@ Con ello, **Academy** promueve un modelo educativo más libre, confiable y parti
 
 ---
 
-# 2. Cronograma de Alto Nivel 📅  
+# 2. Cronograma de Alto Nivel   
 
 | **Fase** | **Actividades Principales** | **Responsable(s)** | **Duración Estimada** |
 |-----------|-----------------------------|--------------------|------------------------|
@@ -23,7 +23,7 @@ Con ello, **Academy** promueve un modelo educativo más libre, confiable y parti
 
 ---
 
-# 3. Asignación de Roles y Responsabilidades 👩‍💻  
+# 3. Asignación de Roles y Responsabilidades   
 
 | **Integrante** | **Rol Principal** | **Responsabilidades** |
 |----------------|------------------|------------------------|
@@ -37,7 +37,7 @@ Todo el equipo trabajará de manera coordinada en el desarrollo, pruebas e integ
 
 ---
 
-# 4. Políticas de Comunicación del Equipo 💬  
+# 4. Políticas de Comunicación del Equipo  
 
 Para garantizar una colaboración fluida y un desarrollo efectivo del proyecto **Academy**, se establecen las siguientes políticas:  
 
