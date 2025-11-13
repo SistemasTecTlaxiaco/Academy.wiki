@@ -1,4 +1,4 @@
-# 🛰️ Plan de Comunicación del Proyecto Academy  
+# Plan de Comunicación del Proyecto Academy  
 
 **Equipo:** Kevin, Uriel, Evelyn y Ariadna  
 **Repositorio:** [https://github.com/SistemasTecTlaxiaco/academy](https://github.com/SistemasTecTlaxiaco/Academy/wiki)  
@@ -6,7 +6,7 @@
 
 ---
 
-## ☕ 1. Introducción  
+## 1. Introducción  
 
 El presente documento define el **plan de comunicación y seguimiento del proyecto Academy**, una plataforma educativa basada en **tecnologías Web 3** que busca descentralizar la gestión y distribución de cursos y documentos digitales.  
 
@@ -16,7 +16,7 @@ De esta forma, se promueve la **coordinación continua**, la **resolución rápi
 
 ---
 
-## 🗂️ 2. Formato del Informe de Progreso Semanal  
+## 2. Formato del Informe de Progreso Semanal  
 
 El equipo **Academy** elaborará un informe de avance cada semana utilizando el siguiente formato:  
 
@@ -32,7 +32,7 @@ Cada integrante deberá registrar el avance de su área (frontend, backend, bloc
 
 ---
 
-## 💬 3. Canales y Herramientas de Comunicación  
+## 3. Canales y Herramientas de Comunicación  
 
 Para garantizar una comunicación ágil y documentada, el equipo empleará los siguientes medios:  
 
@@ -45,7 +45,7 @@ Para garantizar una comunicación ágil y documentada, el equipo empleará los s
 
 ---
 
-## 📅 4. Frecuencia y Tipos de Reuniones  
+## 4. Frecuencia y Tipos de Reuniones  
 
 | **Tipo de reunión** | **Objetivo principal** | **Frecuencia** | **Participantes** |
 |----------------------|------------------------|----------------|-------------------|
@@ -56,7 +56,7 @@ Para garantizar una comunicación ágil y documentada, el equipo empleará los s
 
 ---
 
-## 🧩 5. Normas de Comunicación  
+## 5. Normas de Comunicación  
 
 - **Respuestas rápidas:** Todos los mensajes o *issues* deberán tener respuesta en un máximo de **24 horas hábiles**.  
 - **Compromiso y responsabilidad:** Cada integrante se hará cargo de sus tareas asignadas y reportará avances o bloqueos.  
@@ -66,7 +66,7 @@ Para garantizar una comunicación ágil y documentada, el equipo empleará los s
 
 ---
 
-## 🌟 6. Conclusión  
+## 6. Conclusión  
 
 El **plan de comunicación de Academy** garantiza una colaboración efectiva entre los integrantes, manteniendo la **transparencia, organización y eficiencia** necesarias para cumplir con los objetivos del proyecto.  
 
